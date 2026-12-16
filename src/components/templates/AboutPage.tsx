@@ -32,7 +32,7 @@ export default function AboutPage() {
                 web applications that drive real business impact.
               </p>
               <p className="text-gray-400 text-xl leading-relaxed">
-                I hold a degree in Information Technology and I've spent over 7
+                I hold a degree in Information Technology and I've spent over 8
                 years building scalable solutions across diverse industries,
                 from e-learning platforms and government systems to AI-powered
                 applications and microservices architectures.
