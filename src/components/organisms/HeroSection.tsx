@@ -121,31 +121,31 @@ export default function HeroSection() {
         </div>
 
         {/* Right Content - Profile Image with modern effects */}
-        <div className="flex justify-center relative">
-          <div className="relative group">
+        <div className="flex justify-center relative py-8">
+          <div className="relative group flex items-center justify-center">
             {/* Glowing circle */}
-            <div className="absolute inset-4 rounded-full bg-gradient-to-r from-orange-500 via-cyan-500 to-purple-500 opacity-50 blur-md animate-spin-slow"></div>
+            <div className="w-72 h-72 sm:w-80 sm:h-80 absolute rounded-full bg-gradient-to-r from-orange-500 via-cyan-500 to-purple-500 opacity-50 blur-md animate-spin-slow"></div>
 
             {/* Orange circle background with glow */}
-            <div className="w-80 h-80 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full absolute -z-10 top-4 left-4 blur-sm opacity-80 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="w-64 h-64 sm:w-72 sm:h-72 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full absolute -z-10 blur-sm opacity-80 group-hover:opacity-100 transition-opacity duration-500"></div>
 
             {/* Profile Image */}
-            <div className="overflow-hidden flex items-center justify-center relative z-10 transition-all duration-500">
+            <div className="overflow-hidden rounded-full flex items-end justify-center relative z-10 w-64 h-64 sm:w-72 sm:h-72 transition-all duration-500">
               <img
                 src="/me.png"
                 alt="Carlos Viana"
-                className="w-full max-h-[460px] object-cover group-hover:scale-110 transition-transform duration-700"
+                className="w-full h-full object-contain object-bottom group-hover:scale-105 transition-transform duration-700"
               />
             </div>
 
             {/* Decorative code elements */}
-            <div className="absolute -top-12 -right-6 text-orange-500 text-6xl opacity-60 font-mono animate-bounce">
+            <div className="absolute -top-6 -right-6 text-orange-500 text-5xl sm:text-6xl opacity-60 font-mono animate-bounce z-20 pointer-events-none">
               &lt;/&gt;
             </div>
-            <div className="absolute -bottom-1 -left-8 text-cyan-500 text-6xl opacity-60 font-mono animate-float">
+            <div className="absolute -bottom-8 -left-12 text-cyan-500 text-5xl sm:text-6xl opacity-60 font-mono animate-float z-20 pointer-events-none">
               {"{}"}
             </div>
-            <div className="absolute top-1/3 -right-8 text-purple-500 text-5xl opacity-60 font-mono animate-ping">
+            <div className="absolute top-1/3 -right-12 text-purple-500 text-4xl sm:text-5xl opacity-60 font-mono animate-ping z-20 pointer-events-none">
               [ ]
             </div>
           </div>
